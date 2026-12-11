@@ -1,5 +1,14 @@
+/* Bloque: la caja entera del producto */
 .producto { padding: 20px; }
+/* Elemento: el título del producto */
 .producto__titulo { font-size: 24px; }
+/* Elemento: el texto/descripción del producto */
 .producto__texto { color: gray; }
+/* Elemento: el botón del producto (estilo base) */
 .producto__boton { padding: 10px; }
+/* Modificador: variante "principal" del botón, le pone fondo azul */
 .producto__boton--principal { background-color: blue; }
+/* Todos los parrafos en rojo */
+p { color: red;}
+/* elemento con el id contenedor */
+#contenedor { color: black;}

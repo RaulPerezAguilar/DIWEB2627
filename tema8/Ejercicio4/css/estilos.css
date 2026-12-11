@@ -1,0 +1,127 @@
+:root {
+  --principal: #2c3e50;
+  --secundario: #e67e22;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+}
+
+/* ---------- MENÚ ---------- */
+nav {
+  background-color: var(--principal);
+}
+
+nav ul {
+  list-style: none; /* 2. Quita las viñetas */
+  margin: 0;
+  padding: 10px;    /* 3. Relleno */
+  text-align: center;
+}
+
+nav li {
+  display: inline-block; /* 1. Los elementos de la lista en horizontal */
+  margin: 0 5px;         /* 3. Margen entre opciones */
+}
+
+/* 4. Estados de los enlaces (orden LVHA) */
+nav a:link {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 10px 15px;
+  display: inline-block;
+}
+
+nav a:visited {
+  color: #dddddd;
+}
+
+nav a:hover {
+  background-color: var(--secundario);
+  color: #ffffff;
+}
+
+nav a:active {
+  background-color: #c0392b;
+}
+
+/* ---------- FORMULARIO ---------- */
+form {
+  width: 90%;
+  max-width: 450px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 10px;
+}
+
+h2 {
+  color: var(--principal);
+  margin-top: 0;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+/* 6. Campos */
+input[type="text"],
+input[type="email"],
+textarea {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid gray;
+  border-radius: 5px;
+}
+
+textarea {
+  resize: vertical; /* solo se puede estirar hacia abajo */
+}
+
+.check {
+  display: inline;
+}
+
+/* 6. Botones */
+button {
+  background-color: var(--principal);
+  color: #ffffff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: var(--secundario);
+}
+
+/* 7. :focus -> el campo donde estás escribiendo */
+input:focus,
+textarea:focus {
+  outline: none;
+  border: 2px solid var(--secundario);
+}
+
+/* 7. :checked -> la etiqueta de la casilla se pone en negrita y naranja */
+input:checked + label {
+  font-weight: bold;
+  color: var(--secundario);
+}
+
+/* 7. :disabled -> gris y sin cursor de mano */
+input:disabled,
+button:disabled {
+  background-color: #cccccc;
+  color: #777777;
+  cursor: not-allowed;
+}

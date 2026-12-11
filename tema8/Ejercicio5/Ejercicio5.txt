@@ -1,0 +1,41 @@
+EJERCICIO 5 - Auditoría y depuración de una hoja de estilos CSS
+
+Tarea 1. Inspección inicial (F12 -> Styles y Computed)
+Problemas encontrados:
+1. La cabecera no tiene padding (el texto va pegado a los bordes).
+2. Las tarjetas no caben en una fila, la tercera baja a la línea de abajo.
+3. El precio sale en verde en vez de naranja (color secundario).
+4. Los inputs del formulario se salen por la derecha de su caja.
+
+Tarea 2. Variables personalizadas
+Error: padding: var(espaciado);
+Por qué: para usar una variable hay que poner los dos guiones: var(--espaciado).
+Sin ellos el navegador lo marca como inválido y no aplica el padding.
+Corrección: padding: var(--espaciado);
+También se usa --espaciado en .servicios, .tarjeta y .contacto en lugar de 20px.
+
+Tarea 3. Modelo de cajas
+Error: .tarjeta tenía box-sizing: content-box (en una segunda regla repetida).
+Por qué: con content-box el ancho real es 30% + 40px de padding + 2px de borde
++ 20px de margen. Tres tarjetas así ocupan más del 100% y no caben.
+Corrección: box-sizing: border-box; (el padding y el borde van dentro del 30%)
+y se juntan las dos reglas .tarjeta en una sola.
+Lo mismo pasaba con los input (width: 100% + padding), también se pone border-box.
+
+Tarea 4. Cascada y especificidad
+Error: había dos reglas .precio. La primera ponía color: var(--color-secundario)
+y la última color: green.
+Por qué: las dos tienen la misma especificidad (una clase), así que gana
+la que está más abajo en el archivo (la verde).
+Corrección: borrar la regla .precio { color: green; } sin usar !important.
+
+Tarea 5. Validación
+Se pasa estilos.css por https://jigsaw.w3.org/css-validator/
+Antes: error en var(espaciado).
+Después de corregir: sin errores.
+
+Tarea 6. Entrega
+- index.html
+- estilos.css corregido
+- Captura de la página final (hacerla abriendo index.html en el navegador)
+- Esta explicación

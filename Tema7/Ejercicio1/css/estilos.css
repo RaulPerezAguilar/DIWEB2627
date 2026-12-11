@@ -1,8 +1,8 @@
-/* 1 */ p { }
-/* 2 */ #contenedor { }
-/* 3 */ .destacado { }
-/* 4 */ p.texto { }
-/* 5 */ section p { }
-/* 6 */ button { }
-/* 7 */ section > :first-child { }
-/* 8 */ p.texto.destacado { }
+/* 1 */ p { }                        /* Selecciona todos los párrafos <p> de la página */
+/* 2 */ #contenedor { }              /* Selecciona el elemento con id="contenedor" (el div principal) */
+/* 3 */ .destacado { }               /* Selecciona cualquier elemento con la clase "destacado" */
+/* 4 */ p.texto { }                  /* Selecciona solo los <p> que tienen la clase "texto" */
+/* 5 */ section p { }                /* Selecciona los <p> que están dentro de un <section> (a cualquier nivel) */
+/* 6 */ button { }                   /* Selecciona todos los botones <button> */
+/* 7 */ section > :first-child { }   /* Selecciona el primer hijo directo de cada <section> */
+/* 8 */ p.texto.destacado { }        /* Selecciona los <p> que tienen a la vez las clases "texto" y "destacado" */

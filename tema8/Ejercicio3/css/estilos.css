@@ -1,0 +1,83 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f4f4;
+}
+
+.producto {
+  /* relative: sirve de referencia para los hijos con absolute */
+  position: relative;
+  width: 280px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px gray;
+  text-align: center;
+}
+
+/* 1. Zona visual del producto */
+.imagen {
+  height: 160px;
+  background-color: #dfe6e9;
+  border-radius: 8px;
+  font-size: 80px;
+  line-height: 160px;
+}
+
+/* 4. Etiqueta "Oferta" en la esquina superior izquierda */
+.oferta {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background-color: #e74c3c;
+  color: #ffffff;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-weight: bold;
+  z-index: 2; /* por delante de la imagen */
+}
+
+/* 6. Círculo que se superpone a la imagen (abajo a la derecha) */
+.icono {
+  position: absolute;
+  top: 150px;
+  right: 10px;
+  width: 50px;
+  height: 50px;
+  line-height: 50px;
+  border-radius: 50%;
+  background-color: #e67e22;
+  color: #ffffff;
+  font-weight: bold;
+  z-index: 3; /* el más alto: queda encima de todo */
+}
+
+h2 {
+  color: #2c3e50;
+}
+
+/* 3. Precio */
+.precio {
+  font-size: 1.5em;
+  font-weight: bold;
+  color: #27ae60;
+}
+
+.precio s {
+  font-size: 0.6em;
+  color: gray;
+}
+
+/* 5. Botón */
+.boton {
+  display: inline-block;
+  background-color: #2c3e50;
+  color: #ffffff;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.boton:hover {
+  background-color: #e67e22;
+}

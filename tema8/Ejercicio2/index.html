@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejercicio 2 - Modelo de cajas</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <h1>Laboratorio del modelo de cajas</h1>
+
+  <!-- 6. Contenedor principal centrado -->
+  <main class="contenedor">
+
+    <!-- 1. Tres tarjetas con contenido diferente -->
+    <article class="tarjeta content">
+      <h2>Tarjeta 1: content-box</h2>
+      <p>width: 250px + padding 20px + borde 5px.</p>
+      <p>Ancho total: 250 + 40 + 10 = <strong>300px</strong>.</p>
+    </article>
+
+    <article class="tarjeta border">
+      <h2>Tarjeta 2: border-box</h2>
+      <p>width: 250px + padding 20px + borde 5px.</p>
+      <p>Ancho total: <strong>250px</strong> (el padding y el borde van dentro).</p>
+    </article>
+
+    <article class="tarjeta tercera">
+      <h2>Tarjeta 3</h2>
+      <p>Esta tarjeta tiene un borde discontinuo, esquinas distintas y sombra.</p>
+    </article>
+
+  </main>
+
+</body>
+</html>

@@ -1,0 +1,77 @@
+/* 3. Paleta de colores: se guardan en variables para reutilizarlas */
+:root {
+  --principal: #2c3e50;   /* azul oscuro para títulos */
+  --secundario: #e67e22;  /* naranja para el botón */
+  --texto: #333333;       /* gris oscuro para leer bien */
+  --fondo: #f4f4f4;       /* gris claro de fondo */
+  --blanco: #ffffff;
+}
+
+body {
+  /* 1. Familia tipográfica: si no hay Arial usa Helvetica y si no, una sans-serif */
+  font-family: Arial, Helvetica, sans-serif;
+  /* 2. Tamaño base de los párrafos */
+  font-size: 16px;
+  color: var(--texto);
+  /* 4. Color de fondo de toda la página */
+  background-color: var(--fondo);
+  margin: 0;
+  /* 6. Espaciado entre líneas para que se lea mejor */
+  line-height: 1.6;
+}
+
+header {
+  /* 5. Gradiente de fondo: pasa de un color a otro de izquierda a derecha */
+  background: linear-gradient(to right, var(--principal), #3498db);
+  color: var(--blanco);
+  /* 6. Centra el texto del encabezado */
+  text-align: center;
+  padding: 40px 20px;
+}
+
+/* 2. Tamaños de los títulos (h1 más grande que h2) */
+h1 {
+  font-size: 2.5em;
+  margin: 0;
+}
+
+h2 {
+  font-size: 1.8em;
+  color: var(--principal);
+}
+
+h3 {
+  font-size: 1.3em;
+  color: var(--secundario);
+}
+
+.tarjeta {
+  /* 4. Fondo blanco para que la tarjeta destaque sobre el gris */
+  background-color: var(--blanco);
+  max-width: 700px;
+  margin: 30px auto; /* auto la centra horizontalmente */
+  padding: 20px;
+}
+
+.texto-justificado {
+  /* 6. Alineación justificada: el texto ocupa todo el ancho */
+  text-align: justify;
+  /* 6. Separación inferior respecto al siguiente elemento */
+  margin-bottom: 20px;
+}
+
+.boton {
+  display: inline-block;
+  background-color: var(--secundario);
+  color: var(--blanco);
+  padding: 10px 20px;
+  text-decoration: none; /* quita el subrayado del enlace */
+}
+
+footer {
+  /* 4. Mismo color que los títulos para mantener la paleta */
+  background-color: var(--principal);
+  color: var(--blanco);
+  text-align: center;
+  padding: 10px;
+}

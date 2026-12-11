@@ -1,7 +1,7 @@
 Actividad 2. ¿Qué elementos selecciona cada selector?
 
-main p { }        -> Noticia 1, 2, 3 y 4
-main > p { }      -> Noticia 1, 2 y 4
-h2 + p { }        -> Noticia 1 y 4
-h2 ~ p { }        -> Noticia 1, 2 y 4
-p.importante { }  -> Noticia 2
+main p { }        -> Noticia 1, 2, 3 y 4   (todos los <p> dentro de main, estén donde estén)
+main > p { }      -> Noticia 1, 2 y 4      (solo los <p> que son hijos directos de main)
+h2 + p { }        -> Noticia 1 y 4         (el <p> que va justo después de un <h2>)
+h2 ~ p { }        -> Noticia 1, 2 y 4      (todos los <p> hermanos que van después de un <h2>)
+p.importante { }  -> Noticia 2             (los <p> que tienen la clase "importante")

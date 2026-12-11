@@ -111,6 +111,7 @@ h1 em { color: var(--coral); font-family: var(--display); font-weight: 400; }
 .format-tag { justify-self: start; padding: 5px 7px; font-family: var(--mono); font-size: 8px; letter-spacing: .03em; }
 .format-tag.web { background: var(--green-pale); color: var(--green); }
 .format-tag.pdf { background: var(--coral-pale); color: #a64b38; }
+.format-tag.txt { background: #e8e6f3; color: #4f4785; }
 .activity-open { border: 0; background: none; color: var(--muted); cursor: pointer; text-align: left; font-size: 10px; }
 .activity-open:hover { color: var(--coral); }
 .activity-arrow { color: var(--coral); font-size: 16px; transition: transform .2s; }

@@ -1,7 +1,8 @@
 Actividad 5. Refactorización con BEM
 
-1. Bloque: caja -> producto
+1. Bloque: caja -> producto              (el bloque es el componente principal)
 2. producto, producto__titulo, producto__texto, producto__boton
-3. producto__boton
-4. producto__boton--principal
+                                         (los elementos van con __ y son partes del bloque)
+3. producto__boton                       (elemento botón dentro del bloque producto)
+4. producto__boton--principal            (los modificadores van con -- y cambian el aspecto)
 5. Ver css/estilos.css

@@ -1,0 +1,96 @@
+:root {
+    --color-principal: #263746;
+    --color-secundario: #fca311;
+    --color-fondo: #f2f2f2;
+    --espaciado: 20px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--color-fondo);
+    margin: 0;
+    color: #333;
+}
+
+header {
+    background-color: var(--color-principal);
+    color: white;
+    /* CORREGIDO (Tarea 2): antes era var(espaciado). Las variables
+       necesitan los dos guiones "--", si no, el padding no se aplica */
+    padding: var(--espaciado);
+    text-align: center;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+.servicios {
+    background-color: white;
+    /* Tarea 2: se usa la variable en vez de 20px para ser coherentes */
+    padding: var(--espaciado);
+}
+
+/* CORREGIDO (Tarea 3): había dos reglas .tarjeta, ahora es una sola */
+.tarjeta {
+    display: inline-block;
+    width: 30%;
+    padding: var(--espaciado);
+    border: 1px solid #ccc;
+    margin: 10px;
+    vertical-align: top;
+    /* Antes era content-box: el padding y el borde se SUMABAN al 30%
+       y las tarjetas no cabían. Con border-box van DENTRO del 30% */
+    box-sizing: border-box;
+}
+
+/* CORREGIDO (Tarea 4): se borra la segunda regla .precio { color: green; }.
+   Las dos tenían la misma especificidad, así que ganaba la última (verde) */
+.precio {
+    display: block;
+    color: var(--color-secundario);
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.contacto {
+    background-color: white;
+    padding: var(--espaciado);
+    margin-top: 30px;
+}
+
+input {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    /* CORREGIDO: con 100% + padding el input se salía de la caja.
+       border-box mete el padding dentro del 100% */
+    box-sizing: border-box;
+}
+
+button {
+    background-color: var(--color-principal);
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: var(--color-secundario);
+}
+
+footer {
+    background-color: var(--color-principal);
+    color: white;
+    text-align: center;
+    padding: 15px;
+}

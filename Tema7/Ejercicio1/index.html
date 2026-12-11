@@ -3,16 +3,23 @@
 <head>
     <meta charset="UTF-8">
     <title>Actividad 1</title>
+    <!-- Enlaza la hoja de estilos con los selectores del ejercicio -->
     <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
+    <!-- Contenedor principal, se selecciona con #contenedor -->
     <div id="contenedor">
+        <!-- Título con clase "titulo" -->
         <h1 class="titulo">Mi página</h1>
+        <!-- Párrafo con clase "texto" (lo pilla p y p.texto) -->
         <p class="texto">Primer párrafo</p>
+        <!-- Párrafo con dos clases (lo pilla .destacado y p.texto.destacado) -->
         <p class="texto destacado">Segundo párrafo</p>
         <section>
+            <!-- Párrafo dentro de section (lo pilla section p y section > :first-child) -->
             <p class="texto">Tercer párrafo</p>
         </section>
+        <!-- Botón (lo pilla el selector button) -->
         <button class="boton">Enviar</button>
     </div>
 </body>

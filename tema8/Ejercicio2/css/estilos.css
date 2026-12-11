@@ -1,0 +1,54 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+}
+
+h1 {
+  text-align: center;
+  color: #2c3e50;
+}
+
+/* 6. Centrar el contenedor principal: ancho definido + margin auto */
+.contenedor {
+  width: 80%;
+  max-width: 1000px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  padding: 20px;
+}
+
+.tarjeta {
+  display: inline-block;  /* para que salgan una al lado de otra */
+  vertical-align: top;
+  /* 2. Dimensiones */
+  width: 250px;
+  min-height: 180px;
+  /* 3. Relleno (dentro) y margen (fuera) */
+  padding: 20px;
+  margin: 10px;
+  /* 4. Borde y esquinas redondeadas */
+  border: 5px solid #2c3e50;
+  border-radius: 12px;
+  background-color: #ffffff;
+}
+
+/* 5. content-box (por defecto): el width solo cuenta el contenido.
+   Mide 250 + 40 de padding + 10 de borde = 300px */
+.content {
+  box-sizing: content-box;
+}
+
+/* 5. border-box: el width ya incluye padding y borde. Mide 250px justos */
+.border {
+  box-sizing: border-box;
+  border-color: #e67e22;
+}
+
+/* 4. Bordes distintos y una esquina diferente en cada lado */
+.tercera {
+  box-sizing: border-box;
+  border: 3px dashed #27ae60;
+  border-radius: 10px 30px 10px 30px;
+  box-shadow: 4px 4px 10px gray;
+}

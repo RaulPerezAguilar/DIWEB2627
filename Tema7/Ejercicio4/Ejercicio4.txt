@@ -1,7 +1,12 @@
 Actividad 4. El conflicto de especificidad
 
 1. Rojo.
+   (Gana la regla con más especificidad, no la que va última)
 2. #principal p (1,0,1), porque tiene un ID.
+   (Un ID pesa más que cualquier número de clases)
 3. Sería morado, gana .mensaje.destacado (0,2,0).
+   (Dos clases pesan más que una clase + una etiqueta)
 4. Seguiría rojo. Solo cambiaría si se hubiera quitado #principal p (ganaría la última por orden).
+   (El orden solo decide cuando dos reglas tienen la misma especificidad)
 5. No usar IDs para estilos, usar clases con poca especificidad (BEM) y evitar !important.
+   (Así todas las reglas pesan parecido y es fácil sobrescribirlas)

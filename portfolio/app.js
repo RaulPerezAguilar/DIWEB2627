@@ -207,6 +207,210 @@ const themes = [
         format: "web",
         path: "../Tema5/Ejercicio5/ejercicio5_variable.html",
         filename: "ejercicio5_variable.html"
+      },
+      {
+        id: "tema-05-ejercicio-06",
+        number: "06",
+        title: "Plantilla HTML con iframe",
+        description: "Plantilla común para inicio, contactos y noticias, con un iframe en la zona principal.",
+        format: "web",
+        path: "../Tema5/Ejercicio6/index.html",
+        filename: "index.html"
+      },
+      {
+        id: "tema-05-ejercicio-06b",
+        number: "06b",
+        title: "Frames, iframes y plantillas",
+        description: "Diferencias entre frame e iframe, ventajas de una plantilla y riesgos de seguridad.",
+        format: "txt",
+        path: "../Tema5/Ejercicio6/Enunciado.txt",
+        filename: "Enunciado.txt"
+      },
+      {
+        id: "tema-05-ejercicio-07",
+        number: "07",
+        title: "Gestores de contenido (CMS)",
+        description: "Qué es un CMS, cuándo usarlo y comparativa: WordPress, Joomla, Drupal, PrestaShop y Shopify.",
+        format: "txt",
+        path: "../Tema5/Ejercicio7/Ejercicio7.txt",
+        filename: "Ejercicio7.txt"
+      }
+    ]
+  },
+  {
+    id: "tema-06",
+    number: "06",
+    title: "Hojas de estilo CSS",
+    description: "Estilos en línea, internos y externos, temas y cascada.",
+    activities: [
+      {
+        id: "tema-06-ejercicio-01a",
+        number: "01a",
+        title: "Estilos en línea",
+        description: "Página de un centro educativo con el estilo escrito en cada etiqueta.",
+        format: "web",
+        path: "../Tema6/Ejercicio1/apartado%201/index.html",
+        filename: "index.html"
+      },
+      {
+        id: "tema-06-ejercicio-01b",
+        number: "01b",
+        title: "Estilos internos",
+        description: "La misma página con los estilos reunidos en la etiqueta style del head.",
+        format: "web",
+        path: "../Tema6/Ejercicio1/apartado%202/index.html",
+        filename: "index.html"
+      },
+      {
+        id: "tema-06-ejercicio-01c",
+        number: "01c",
+        title: "En línea frente a interno",
+        description: "Comparación de ambas soluciones y por qué usar una hoja externa en un proyecto real.",
+        format: "txt",
+        path: "../Tema6/Ejercicio1/apartado%203.txt",
+        filename: "apartado 3.txt"
+      },
+      {
+        id: "tema-06-ejercicio-02",
+        number: "02",
+        title: "Tema claro y tema oscuro",
+        description: "Dos hojas de estilo externas (claro.css y oscuro.css) para la misma página.",
+        format: "web",
+        path: "../Tema6/Ejercicio2/index.html",
+        filename: "index.html"
+      },
+      {
+        id: "tema-06-ejercicio-03",
+        number: "03",
+        title: "¿Qué estilo prevalece?",
+        description: "Cascada entre hoja externa, estilos internos y estilos en línea.",
+        format: "txt",
+        path: "../Tema6/Ejercicio3/Ejercicio.txt",
+        filename: "Ejercicio.txt"
+      }
+    ]
+  },
+  {
+    id: "tema-07",
+    number: "07",
+    title: "Selectores, especificidad y BEM",
+    description: "Selectores CSS, clases e IDs, especificidad y metodología BEM.",
+    activities: [
+      {
+        id: "tema-07-ejercicio-01",
+        number: "01",
+        title: "Identificación de selectores",
+        description: "Selectores de etiqueta, ID, clase, descendiente, primer hijo y clases combinadas.",
+        format: "web",
+        path: "../Tema7/Ejercicio1/index.html",
+        filename: "index.html"
+      },
+      {
+        id: "tema-07-ejercicio-02",
+        number: "02",
+        title: "¿Qué selecciona cada selector?",
+        description: "Descendiente, hijo directo, hermano adyacente, hermanos generales y clase.",
+        format: "txt",
+        path: "../Tema7/Ejercicio2/Ejercicio2.txt",
+        filename: "Ejercicio2.txt"
+      },
+      {
+        id: "tema-07-ejercicio-03",
+        number: "03",
+        title: "Tienda online con clases e IDs",
+        description: "Encabezado con ID, tarjetas de producto, botones, oferta y clase modificadora.",
+        format: "web",
+        path: "../Tema7/Ejercicio3/index.html",
+        filename: "index.html"
+      },
+      {
+        id: "tema-07-ejercicio-04",
+        number: "04",
+        title: "El conflicto de especificidad",
+        description: "Qué regla gana y por qué: IDs, clases, etiquetas y orden en la hoja.",
+        format: "txt",
+        path: "../Tema7/Ejercicio4/Ejercicio4.txt",
+        filename: "Ejercicio4.txt"
+      },
+      {
+        id: "tema-07-ejercicio-05",
+        number: "05",
+        title: "Refactorización con BEM",
+        description: "Tarjeta de producto renombrada con bloque, elementos y modificador.",
+        format: "web",
+        path: "../Tema7/Ejercicio5/index.html",
+        filename: "index.html"
+      },
+      {
+        id: "tema-07-ejercicio-05b",
+        number: "05b",
+        title: "Explicación de la refactorización BEM",
+        description: "Bloque, elementos (__) y modificadores (--) paso a paso.",
+        format: "txt",
+        path: "../Tema7/Ejercicio5/Ejercicio5.txt",
+        filename: "Ejercicio5.txt"
+      }
+    ]
+  },
+  {
+    id: "tema-08",
+    number: "08",
+    title: "Estilo visual y maquetación con CSS",
+    description: "Tipografía, color, modelo de cajas, posicionamiento, formularios y depuración.",
+    activities: [
+      {
+        id: "tema-08-ejercicio-01",
+        number: "01",
+        title: "Identidad visual",
+        description: "Tipografía, tamaños, paleta de colores, gradiente de fondo, alineación y espaciado.",
+        format: "web",
+        path: "../tema8/Ejercicio1/index.html",
+        filename: "index.html"
+      },
+      {
+        id: "tema-08-ejercicio-02",
+        number: "02",
+        title: "Laboratorio del modelo de cajas",
+        description: "Tarjetas con content-box y border-box para comparar padding, borde y margen.",
+        format: "web",
+        path: "../tema8/Ejercicio2/index.html",
+        filename: "index.html"
+      },
+      {
+        id: "tema-08-ejercicio-03",
+        number: "03",
+        title: "Posicionamiento",
+        description: "Tarjeta de producto con etiqueta en una esquina y elementos superpuestos.",
+        format: "web",
+        path: "../tema8/Ejercicio3/index.html",
+        filename: "index.html"
+      },
+      {
+        id: "tema-08-ejercicio-04",
+        number: "04",
+        title: "Menú y formulario",
+        description: "Menú horizontal con una lista y formulario de contacto con estados de botón.",
+        format: "web",
+        path: "../tema8/Ejercicio4/index.html",
+        filename: "index.html"
+      },
+      {
+        id: "tema-08-ejercicio-05",
+        number: "05",
+        title: "Auditoría de una hoja de estilos",
+        description: "Página de servicios corregida: variables, box-sizing y cascada.",
+        format: "web",
+        path: "../tema8/Ejercicio5/index.html",
+        filename: "index.html"
+      },
+      {
+        id: "tema-08-ejercicio-05b",
+        number: "05b",
+        title: "Informe de errores y correcciones",
+        description: "Inspección con F12, var() mal escrito, content-box, reglas duplicadas y validación W3C.",
+        format: "txt",
+        path: "../tema8/Ejercicio5/Ejercicio5.txt",
+        filename: "Ejercicio5.txt"
       }
     ]
   }
@@ -283,7 +487,11 @@ function setDialogView(view) {
   const isCode = view === "code" && selectedActivity?.format === "web";
   previewPanel.hidden = isCode;
   codePanel.hidden = !isCode;
-  documentNotice.hidden = selectedActivity?.format !== "pdf";
+  const format = selectedActivity?.format;
+  documentNotice.hidden = isCode || !["pdf", "txt"].includes(format);
+  documentNotice.textContent = format === "txt"
+    ? "Esta entrega es un documento de texto con las respuestas. Puedes leerlo aquí o descargar el archivo original."
+    : "Esta entrega es un documento PDF. Puedes consultarlo aquí o descargar el archivo original.";
   document.querySelectorAll(".dialog-tab").forEach(tab => {
     const active = tab.dataset.view === (isCode ? "code" : "preview");
     tab.classList.toggle("is-active", active);
